@@ -1,4 +1,3 @@
-Here is the clean, simplified version of the README.md file. I have removed the icons and special formatting to keep it purely professional and practical for your GitHub repository.
 InduSense Predict v3.5
 Industrial HMI and Control Logic Simulator
 
